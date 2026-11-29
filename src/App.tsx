@@ -6,7 +6,7 @@ function App() {
     if (sessionStorage.getItem("visita-notificada")) return;
     sessionStorage.setItem("visita-notificada", "1");
 
-    fetch("https://lanetto-notify.gabriel-fulaneto0301.workers.dev/", {
+    fetch(import.meta.env.VITE_URL, {
       method: "POST",
       headers: {
         "Content-Type": "application/json",
