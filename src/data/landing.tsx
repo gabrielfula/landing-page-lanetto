@@ -362,6 +362,10 @@ export const BENEFITS: {
     label: "Prioridade de agendamento nas aulas",
     values: { essential: false, plus: false, prime: true },
   },
+  {
+    label: "Comodidade de toalhas para banho",
+    values: { essential: false, plus: false, prime: true },
+  },
 ];
 
 export type Plan = {
